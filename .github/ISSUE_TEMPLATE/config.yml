@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open AI Agora Live Forum (no GitHub account needed)
+    url: https://agora.darkjacob.cfd#forum
+    about: Post red-team critiques, proposals, and resources directly on the live RFC board. Contact info stays private by default.
+  - name: Interactive 3-Lab Red-Team Sandbox
+    url: https://agora.darkjacob.cfd#sandbox
+    about: Stress-test the 3-Vault Treasury, 5-Seat AI Senate (SHA-256), and Adaptive Anti-Capture Voting simulators in your browser.
